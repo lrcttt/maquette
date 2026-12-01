@@ -76,7 +76,7 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0;position:relative}
 @media(max-width:1300px){.side{display:none}}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:2.5rem}
 @media(max-width:860px){.trio{grid-template-columns:1fr}}
-.card{background:var(--cr);padding:1.8rem 1.6rem 1.6rem;border:2px solid var(--ink);position:relative;transition:transform .25s}
+.card{color:var(--ink);background:var(--cr);padding:1.8rem 1.6rem 1.6rem;border:2px solid var(--ink);position:relative;transition:transform .25s}
 .card:nth-child(1){transform:rotate(-1.2deg)}.card:nth-child(3){transform:rotate(1.2deg)}
 .card:hover{transform:rotate(0) translateY(-6px)}
 .card .n{position:absolute;top:-1rem;left:1.2rem;background:var(--r);color:#fff;font-family:'Bebas Neue',sans-serif;font-size:1.4rem;padding:.2rem .7rem;letter-spacing:.1em}
@@ -115,7 +115,7 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0;position:relative}
 .cat{position:relative;padding-top:1rem}
 .cat .ph{aspect-ratio:4/3}
 .cat:nth-child(odd) .ph{transform:rotate(-1.5deg)}.cat:nth-child(even) .ph{transform:rotate(1.5deg)}
-.cat .t{position:relative;margin:-2.2rem 1rem 0;background:var(--cr);border:2px solid var(--ink);padding:1.1rem 1.3rem;box-shadow:5px 5px 0 var(--ink)}
+.cat .t{color:var(--ink);position:relative;margin:-2.2rem 1rem 0;background:var(--cr);border:2px solid var(--ink);padding:1.1rem 1.3rem;box-shadow:5px 5px 0 var(--ink)}
 .cat h3{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:2.1rem;line-height:.95;margin-bottom:.3rem}
 .cat p{color:var(--mut);font-size:.98rem}
 .note{border:2px dashed var(--r);padding:1.1rem 1.3rem;margin-top:2.5rem;color:#4a3f38;background:#fff8ee}
