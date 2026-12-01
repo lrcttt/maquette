@@ -36,12 +36,12 @@ nav.menu .btn{padding:.55em 1.1em;font-size:1.1rem;box-shadow:3px 3px 0 var(--r)
  nav.menu .btn{margin-top:1rem;justify-content:center;border-bottom:2px solid var(--cr)}
 }
 .hero{background:var(--r);color:var(--cr);position:relative;overflow:hidden}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.5rem,8vw,6rem)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2rem;align-items:center;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.5rem,8vw,6rem)}
 .wall{position:relative}
 .wall .l{display:block;font-family:'Bebas Neue',sans-serif;line-height:.86;text-transform:uppercase;transform-origin:left center}
 .wall .l1{font-size:clamp(1.3rem,2.6vw,1.8rem);letter-spacing:.3em;opacity:.85;margin-bottom:1rem;transform:rotate(-3deg)}
-.wall .l2{font-size:clamp(4.2rem,11vw,9.2rem);transform:rotate(-3deg)}
-.wall .l3{font-size:clamp(4.2rem,11vw,9.2rem);color:var(--ink);transform:rotate(-3deg) translateX(clamp(.5rem,3vw,2.5rem));margin-top:.2rem}
+.wall .l2{font-size:clamp(3.4rem,11vw,9.2rem);transform:rotate(-3deg)}
+.wall .l3{font-size:clamp(3.4rem,11vw,9.2rem);color:var(--ink);transform:rotate(-3deg) translateX(clamp(.5rem,3vw,2.5rem));margin-top:.2rem}
 .wall .l4{font-size:clamp(2rem,4.6vw,3.6rem);letter-spacing:.06em;margin-top:1.2rem;transform:rotate(-3deg);background:var(--cr);color:var(--r);display:inline-block;padding:.15em .4em .05em;box-shadow:5px 5px 0 var(--ink)}
 .hero p.lead{font-size:clamp(1rem,1.7vw,1.18rem);max-width:30rem;margin:2rem 0 1.8rem;color:#ffe5dd}
 .cta{display:flex;flex-wrap:wrap;gap:1rem}
@@ -54,7 +54,7 @@ nav.menu .btn{padding:.55em 1.1em;font-size:1.1rem;box-shadow:3px 3px 0 var(--r)
 .stack:hover .a{transform:rotate(-6deg) translateY(-6px)}
 .stack:hover .b{transform:rotate(5deg) translateY(6px)}
 .stack .lab{position:absolute;left:-6px;bottom:6%;background:var(--ink);color:var(--cr);font-family:'Bebas Neue',sans-serif;letter-spacing:.12em;padding:.5rem .9rem;transform:rotate(-4deg);z-index:2}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:2.5rem}.stack{height:62vw;max-height:420px}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:2.5rem}.stack{height:62vw;max-height:420px}}
 .tick{background:var(--ink);color:var(--cr);overflow:hidden;white-space:nowrap;padding:.8rem 0;transform:rotate(-1.2deg);width:104%;margin:-.6rem 0 -.6rem -2%;position:relative;z-index:3}
 .tick div{display:inline-block;animation:mq 26s linear infinite;font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:.1em}
 .tick span{color:var(--rl);margin:0 1.3rem}
