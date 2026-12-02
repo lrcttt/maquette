@@ -65,20 +65,20 @@ footer{{background:var(--dk);color:rgba(255,255,255,.8);padding:44px 0 34px;text
     page=f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>{E(c['name'])} · {E(c['title'])}</title><meta name="description" content="{E(c['desc'])}">
 <style>{css}</style>{GC}</head><body>
-<header class="top"><div class="w"><a class="lg" href="#"><i>{"" if "logo" in ph else E(c["name"][0])}</i><b>{E(c['name'])}</b></a><nav><a href="#produits">{E(c['prodlabel'])}</a><a href="#avis">Avis</a><a href="#infos">Horaires & accès</a></nav>{soc}</div></header>
+<header class="top"><div class="w"><a class="lg" href="#"><i>{"" if "logo" in ph else E(c["name"][0])}</i><b>{E(c['name'])}</b></a><nav><a href="#produits">{E(c['prodlabel'])}</a><a href="#avis">Avis</a><a href="#infos">{E(c.get('infoh2','Horaires & accès'))}</a></nav>{soc}</div></header>
 <section class="hero" style="padding:0"><div class="bg"></div><div class="w">
 <span class="k">{E(c['kick'])}</span><h1>{E(c['h1'])}</h1><p class="s">{E(c['lead'])}</p>
 {"" if NOH else '<div><span class="etat" id="past"><span id="etat">Horaires</span></span></div>'}
-<div class="btns"><a class="btn p" href="#produits">@@I_FL@@ Voir les {E(c['prodlabel'].lower())}</a><a class="btn" href="tel:{c['telh']}">@@I_TEL@@ {c['tel']}</a><a class="btn" href="#" data-resa>{E(c['resa'])}</a></div>
+<div class="btns"><a class="btn p" href="#produits">@@I_FL@@ {E(c.get('btn1','Voir les '+c['prodlabel'].lower()))}</a><a class="btn" href="tel:{c['telh']}">@@I_TEL@@ {c['tel']}</a><a class="btn" href="#" data-resa>{E(c['resa'])}</a></div>
 <ul class="note">{tags}</ul></div></section>
 <section id="produits"><div class="w"><span class="k" style="color:var(--a)">{E(c['prodkick'])}</span><h2>{E(c['prodh2'])}</h2><p class="sub">{E(c['prodsub'])}</p><div class="grid">{prods}</div></div></section>
 <section class="dark" id="avis"><div class="w split"><div><span class="k">Avis Google</span><h2>{E(c['avish2'])}</h2><div class="stars">★★★★★</div><p class="sub" style="margin-top:6px">{c['note']} sur 5 · {c['nb']} avis Google</p><div class="av" style="grid-template-columns:1fr">{avis}</div></div><div class="ph2"></div></div></section>
-<section id="infos"><div class="w split" style="align-items:start"><div><span class="k" style="color:var(--a)">Venir</span><h2>Horaires & accès</h2>{'<p class="sub">Horaires à ajouter : ils ne sont indiqués ni sur votre fiche Google ni sur votre page Facebook.</p>' if NOH else '<ul id="heures">'+hrows(c['h'])+'</ul>'}
+<section id="infos"><div class="w split" style="align-items:start"><div><span class="k" style="color:var(--a)">{E(c.get('infok','Venir'))}</span><h2>{E(c.get('infoh2','Horaires & accès'))}</h2>{'<p class="sub">'+E(c.get('nohtxt','Horaires à ajouter : ils ne sont indiqués ni sur votre fiche Google ni sur votre page Facebook.'))+'</p>' if NOH else '<ul id="heures">'+hrows(c['h'])+'</ul>'}
 <ul class="inf"><li>@@I_PIN@@<div><b>{E(c['addr1'])}</b><br>{E(c['addr2'])}<br><a href="{maps}" target="_blank" rel="noopener">Itinéraire →</a></div></li><li>@@I_TEL@@<div><a href="tel:{c['telh']}"><b>{c['tel']}</b></a></div></li></ul></div>
 <div class="map"><iframe loading="lazy" title="Plan" src="https://www.google.com/maps?q={c['mapq']}&output=embed"></iframe></div></div></section>
 <footer><div class="w"><b>{E(c['name'])}</b>{E(c['addr1'])} · {E(c['addr2'])} · <a href="tel:{c['telh']}">{c['tel']}</a>
 @@JLC@@<div class="jaune"><b>Note pour vous (maquette) :</b> {E(c['jaune'])}</div></div></footer>
-<div class="mb"><a class="p" href="tel:{c['telh']}">@@I_TEL@@ Appeler</a><a href="#produits">@@I_FL@@ {E(c['prodlabel'])}</a><a href="{maps}" target="_blank" rel="noopener">@@I_PIN@@ Y aller</a></div>
+<div class="mb"><a class="p" href="tel:{c['telh']}">@@I_TEL@@ Appeler</a><a href="#produits">@@I_FL@@ {E(c['prodlabel'])}</a><a href="{maps}" target="_blank" rel="noopener">@@I_PIN@@ {E(c.get('mbmap','Y aller'))}</a></div>
 {'' if NOH else '<script>'+lib.hours_js(H)+'</script>'}</body></html>'''
     page=rules2.apply(page,dict(tel=c['tel'],telh=c['telh'],fav=(c['name'][0],t['a'],'#fff'),mode='devis',devis_titre=c['resa'],devis_qui=c['qui']))
     page=page.replace('https://lrcttt.github.io/maquette/','https://jlc-service.fr/')
