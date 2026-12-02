@@ -219,3 +219,14 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;padding
  body{padding-bottom:76px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.mani .l span,.hero h1 .l span,.hero .row,.hero .meta,.phero p,.phero h1 .l span{opacity:1;transform:none}.wipe::after{display:none}}
+.menu-x .stage{aspect-ratio:1}
+.s-k .mani .k{color:var(--r)}
+.s-k .spice .big{color:var(--r)}
+.s-k .bar{background:rgba(255,255,255,.15)}
+.s-k .bar i{background:var(--r)}
+.s-k .lv button.on{background:var(--r);border-color:var(--r);color:var(--w)}
+.s-k .arrows button:hover{color:var(--k)}
+.s-k .btn-w{color:var(--k)}
+.s-k .btn-w::before{background:var(--r)}
+.s-k .btn-o:hover{color:var(--k)}
+.strip .ph{flex-basis:min(70vw,460px)}
