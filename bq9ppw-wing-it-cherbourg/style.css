@@ -231,3 +231,10 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;padding
 .s-k .btn-o:hover{color:var(--k)}
 .strip .ph{flex-basis:min(70vw,460px)}
 .mani .l,.hero h1 .l,.phero h1 .l{padding-bottom:.1em;margin-bottom:-.1em}
+.top nav.menu{margin-left:auto}
+.hr{display:flex;align-items:center;gap:.4rem;margin-left:1.4rem;padding-left:1.4rem;border-left:1px solid var(--line)}
+.hsoc{display:flex;gap:.3rem}
+.hsoc a{width:40px;height:40px;display:grid;place-items:center;color:var(--w);transition:background .2s,color .2s}
+.hsoc a:hover{background:var(--w);color:var(--r)}
+.hsoc svg{width:21px;height:21px}
+@media(max-width:860px){.hr{margin-left:auto;padding-left:0;border-left:0}}
