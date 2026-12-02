@@ -230,3 +230,4 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;padding
 .s-k .btn-w::before{background:var(--r)}
 .s-k .btn-o:hover{color:var(--k)}
 .strip .ph{flex-basis:min(70vw,460px)}
+.mani .l,.hero h1 .l,.phero h1 .l{padding-bottom:.1em;margin-bottom:-.1em}
