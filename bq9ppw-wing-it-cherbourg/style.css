@@ -23,13 +23,13 @@ header.top.sc{background:var(--r);border-bottom-color:var(--line)}
 .logo{display:block;height:44px}
 .logo img{height:100%;width:auto}
 nav.menu{display:flex;gap:2rem;align-items:center}
-nav.menu a{text-decoration:none;font-family:'Oswald',sans-serif;font-weight:500;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;padding:.3rem 0;position:relative}
+nav.menu a{white-space:nowrap;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:500;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;padding:.3rem 0;position:relative}
 nav.menu a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--w);transform:scaleX(0);transform-origin:right;transition:transform .3s var(--e)}
 nav.menu a.on::after,nav.menu a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
 nav.menu .btn{padding:.75em 1.2em;font-size:.95rem}
 .burger{display:none;background:none;border:0;color:var(--w);cursor:pointer;padding:.4rem}
 .burger svg{width:30px;height:30px}
-@media(max-width:860px){
+@media(max-width:1100px){
  .burger{display:block}
  nav.menu{position:fixed;inset:80px 0 auto 0;background:var(--r);flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4vw 1.5rem;transform:translateY(-130%);transition:transform .35s var(--e);border-bottom:1px solid var(--line)}
  nav.menu.open{transform:none}
@@ -237,4 +237,4 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;padding
 .hsoc a{width:40px;height:40px;display:grid;place-items:center;color:var(--w);transition:background .2s,color .2s}
 .hsoc a:hover{background:var(--w);color:var(--r)}
 .hsoc svg{width:21px;height:21px}
-@media(max-width:860px){.hr{margin-left:auto;padding-left:0;border-left:0}}
+@media(max-width:1100px){.hr{margin-left:auto;padding-left:0;border-left:0}}
